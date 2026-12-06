@@ -337,6 +337,7 @@
                         AlternationCount="2"
                         AutoGenerateColumns="False"
                         CanUserAddRows="False"
+                        CanUserSortColumns="False"
                         HeadersVisibility="Column"
                         ItemsSource="{Binding TaskRows}">
                         <DataGrid.Columns>
