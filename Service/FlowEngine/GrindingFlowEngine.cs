@@ -2654,6 +2654,7 @@ public sealed class GrindingFlowEngine : IDisposable
             action.BeginStep(FlowActionStep.NotifyDownstream,
                 new FlowActionPosition(ApplyOffsetX(unloadX), ApplyOffsetY(unloadY), _cfg.Grinding.SafeZHeight), "写M721通知ST710放料完成");
             action.MarkCommandSent();
+            //! 写M721=1
             await _mc64.WriteMBitInWordAsync(720, 1, true, ct);
             operationalTracker.CompleteMonitorStep(OperationalMonitorStepKind.DownstreamNotification, "M721",
                 "M721写入成功返回，下料架放版通知已确认");

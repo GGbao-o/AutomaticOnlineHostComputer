@@ -26,3 +26,11 @@ publish/
 
 # NuGet缓存
 packages/
+
+
+[Bb]in/
+[Oo]bj/
+.idea/
+.vs/
+bin_codex/
+bin_verify/
